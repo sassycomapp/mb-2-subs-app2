@@ -1,4 +1,8 @@
 allow_embedding: false
+dependencies:
+- dep_id: dep_vkvlh8880big
+  resolution_hints: {app_id: UGGJBAZUZ74XZ7VU, name: m3-custom-theme, package_name: m3}
+  version: {branch: master}
 name: mb-2-subs-app2
 package_name: mb_2_subs_app2
 runtime_options:
